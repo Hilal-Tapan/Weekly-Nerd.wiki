@@ -1,8 +1,9 @@
-# Susan Lau
-## Campspace
+# Susan Lau - Campspace
 Susan Lau werkt voor Campspace. Met Campspace kan je zoeken naar een kampeerplek. Het is eigenlijk net een Airbnb, maar dan voor kamperen, is hoe zij het omschreef.
 
-### Data
+***
+
+## Data
 Met data kun je je statische HTML dynamischer maken en dat kunnen wij doen met templates. Ze liet vooral zien hoe ze door de gegevens loopte.
 Op de Campsite website kun je ook lezen over blogs. Al deze gegevens staan ​​in een database en deze liet ze zien. Ze had het ook over het gebruik van een .exe-lijst in de database.
 
