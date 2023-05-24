@@ -48,3 +48,8 @@ Enkele belangrijke kenmerken van Elasticsearch zijn:
 - Integratiemogelijkheden: Elasticsearch biedt integraties met verschillende programmeertalen, databases en tools. Hierdoor kan het naadloos worden geïntegreerd in bestaande systemen en workflows.
 - Elasticsearch wordt vaak gebruikt voor verschillende toepassingen, zoals logbeheer, zoekmachines, monitoring, e-commerce en meer. Het biedt een krachtige en flexibele oplossing voor het indexeren, zoeken en analyseren van gegevens op grote schaal.
 
+***
+
+## Reflectie
+Ik merkte dat de ict'ers deze presentatie interessanter vonden dan de CMD'ers. Dit was denk ik omdat wij als front-enders er niet heel veel van snapte. Het was wel interessant om te horen over hoe complex die systemen in elkaar zitten en ik denk dat dit altijd goed is om te weten. Maar ik vond de presentatie wel onwijs snel gaan en achterin hoorde je het ook helemaal niet goed. Dit was wel jammer.
+
