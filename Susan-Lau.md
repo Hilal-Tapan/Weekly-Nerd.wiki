@@ -9,6 +9,7 @@ Op de Campsite website kun je ook lezen over blogs. Al deze gegevens staan ​�
 
 ***
 
+
 ### .exe-lijst
 Een .exe-lijst in een database is een lijst met speciale bestanden die gebruikt worden om programma's op een computer uit te voeren. Deze lijst wordt opgeslagen in een database, wat een verzameling is van georganiseerde informatie.
 
@@ -17,9 +18,11 @@ De .exe-lijst kan verschillende doelen hebben, afhankelijk van waarvoor het word
 - Beveiligingscontrole: De lijst kan worden gebruikt om te controleren of bekende of verdachte bestanden worden uitgevoerd. Dit helpt bij het opsporen van mogelijke bedreigingen, zoals verdachte bestanden die niet zouden moeten worden uitgevoerd.
 - Systeembeheer: Een .exe-lijst kan worden gebruikt voor het beheer van computersystemen, zoals het bijhouden van welke programma's op verschillende computers in een netwerk zijn geïnstalleerd. Dit is handig voor zaken als licentiebeheer, software-updates en algemene configuratie van systemen.
 
+
 ### Filteren
 Al het sorteren en filteren gebeurt in de backend. Ze liet paden zien en hoe de filter informatie in het webadres verschijnt. 
 Ook gaf ze aan dat de database gebruik maakt van eendimensionale CSS. Eendimensionale CSS verwijst meestal naar de styling van elementen langs één enkele dimensie, zoals horizontaal of verticaal. Het wordt vaak gebruikt om de lay-out en positionering van elementen op een webpagina te beïnvloeden.
+
 
 ### Symfony
 Ze gebruiken het framework Symfony. Symfony is een populair open-source PHP-framework dat wordt gebruikt voor het ontwikkelen van webtoepassingen. Het is gemaakt om efficiënte, schaalbare en robuuste applicaties te bouwen.
