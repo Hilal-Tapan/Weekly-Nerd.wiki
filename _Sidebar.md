@@ -1,6 +1,6 @@
 ## Weekly Nerd
 * [Susan Lau](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Susan-Lau)
-* [Deanna Bosschert](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
+* [Deanna Bosschert](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Deanna-Bosschert)
 * [Cyd Stumpel](https://github.com/Hilal-Tapan/blok-tech/wiki/requirements)
 * [Aaron Gustafson](https://github.com/Hilal-Tapan/blok-tech/wiki/interface)
 * [Niels Leenheer](https://github.com/Hilal-Tapan/blok-tech/wiki/design-&-styling)
