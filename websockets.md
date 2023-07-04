@@ -88,4 +88,4 @@ Web sockets have transformed web development by enabling real-time communication
 ### References
 - Fette, I., & Melnikov, A. (2011). The WebSocket Protocol. RFC 6455. Retrieved from https://tools.ietf.org/html/rfc6455
 - Mozilla Developer Network (MDN). (n.d.). WebSocket API. Retrieved from https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
-- Geng, X., & Leung, A. (2012). Performance Evaluation of WebSocket and RESTful Services. In Proceedings of the IEEE International Conference on Web Services (ICWS) (pp. 211-218). IEEE.
+- AppMaster. (n.d.). Wat zijn WebSockets en hoe maak je ze aan? [What are WebSockets and how to create them?]. Retrieved from https://appmaster.io/nl/blog/wat-zijn-websockets-en-hoe-maak-je-ze-aan
