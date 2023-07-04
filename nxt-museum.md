@@ -5,6 +5,7 @@ Nxt museum is een museum dat zich richt op mediale kunst. We hebben dit museum b
 
 ## Overzicht
 
+![Schermafbeelding 2023-07-04 om 23 24 42](https://github.com/Hilal-Tapan/Weekly-Nerd/assets/94321859/1cd94804-4efb-4efd-94b1-bfe0bcd832f3)
 
 De tentoonsteling van Viatrix kwam je te zien door het hele museum. Het begon in de entree hal waar je een groot scherm zag met de avatar. Vervolgens elke keer in de tussenruimtes zag je grote schermen met de avatar en het verhaal leek steeds door te gaan. Het trok gelijk je aandacht omdat er zoveel werk in detail zat en het een hele bijzondere avatar is. Het is mooi om naar te kijken en lijkt heel echt. 
 
@@ -32,8 +33,7 @@ Om voice-effecten toe te voegen aan je 3D-avatar, kun je gebruikmaken van audiob
 ## Analyse van het ontwerp
 Het ontwerp is gemaakt op grote tv schermen. Je ziet de avatar heel gedetailleerd op een hele vredige rustige manier. Het karakter heeft geen geslacht maar toch vind ik het vrouwelijk ogen. Door het gebruik van roze kleuren en vrouwelijke gezichts features, lange wimpers en soort make-up rondom de ogen. De manier hoe het karakter beweegt en de stem van het karakter vind ik ook heel vrouwelijk en sierlijk. Op de foto hieronder is het karakter te zien.
 
-![Uploading IMG_4927.PNG…]()
-
+![Schermafbeelding 2023-07-04 om 23 23 50](https://github.com/Hilal-Tapan/Weekly-Nerd/assets/94321859/549676bc-a0f6-4c5c-87e3-577cb400ee3c)
 
 ***
 
