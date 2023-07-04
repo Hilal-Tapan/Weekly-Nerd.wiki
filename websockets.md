@@ -7,6 +7,8 @@ Web sockets are a special way of communication that allows real-time and continu
 ## How Web Sockets Work
 Web sockets use a technology called the WebSocket API, which is a set of tools that help web browsers and servers communicate with each other. To establish a connection, the web browser and the server perform a handshake, where the server verifies the request from the browser. Once the connection is established, both the browser and the server can send and receive data in real time.
 
+![63fe48adb8834a29a618ce84_148 3](https://github.com/Hilal-Tapan/Weekly-Nerd/assets/94321859/c120ab01-52dc-41e7-aff7-6133f16c13a3)
+
 ## How to implement it?
 ### 1. Set Up the Project
 
