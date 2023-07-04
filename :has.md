@@ -39,11 +39,43 @@ div:has(ul) {
 In the above example, any <div> element that contains an <ul> will have a light blue background color applied to it.
 ```
 
+But there are many ways to use it:
+```css
+.selector:has(.class) { ... }
+.selector:has(#id) { ... }
+.selector:has(div) { ... }
+```
+
+## Chainability
+You can chain multiple :has() pseudo-classes one after the other whenever you see fit. The code below demonstrates how this chaining works:
+
+```css
+.selector:has(div):has(.class):has(#id) {
+  ...
+}
+```
+
 ## Compatibility and Browser Support:
 As of the time of writing this article, the :has selector is not widely supported by all browsers. However, some modern browsers like Firefox have started to implement it. It is essential to check the current browser support and consider using alternative approaches or JavaScript-based solutions if broad compatibility is a requirement.
 
+If you use chrome you can set the Experimental Web Platform features to Enabled and you’re good to go. Relaunch the browser and you can work with CSS :has() in your Chrome browser.
+
 ## Alternative Approaches:
 If the :has selector is not supported by your target audience or browser, you can achieve similar functionality using JavaScript or jQuery. By manipulating the DOM, you can check for the presence of specific elements and apply styles accordingly. However, keep in mind that JavaScript-based solutions might have performance implications, and the :has selector offers a more straightforward and efficient approach when supported.
+
+## What is not possible with :has?
+The :has selector in CSS has a specific purpose, but there are certain limitations and use cases where it may not be suitable or applicable. Here are a few scenarios where the :has selector falls short:
+
+- Styling Descendants of the Selected Element:
+The :has selector allows you to select the parent element based on the presence of specific child elements. However, it doesn't provide a way to style the actual descendants of the selected parent element. For example, you cannot directly style the child elements of the selected parent using the :has selector alone.
+
+- Selecting Non-descendant Elements:
+The :has selector is designed to select elements based on their descendants. It cannot be used to select elements that are not descendants of the parent. For instance, you cannot use the :has selector to target sibling elements, previous or subsequent siblings, or elements located elsewhere in the document structure.
+
+- Complex Combinations and Nested Selectors:
+While the :has selector allows you to target elements based on the presence of specific child elements, it doesn't support complex combinations or nested selectors within the :has parentheses. For instance, you cannot use combinators like > (child selector) or ~ (general sibling selector) directly inside the :has selector.
+
+When faced with scenarios where the :has selector is not applicable or falls short, you can explore alternative solutions.
 
 ## Conclusion:
 The :has selector in CSS opens up new possibilities for targeting elements based on their descendants. It provides a concise and powerful way to apply styles to parent elements that contain specific child elements. Although its support is limited, the :has selector demonstrates the evolution of CSS and its commitment to enhancing selectors for developers. When supported, it can streamline your stylesheets and simplify the selection process. As browser support improves, the :has selector is expected to become an essential tool in a front-end developer's toolkit.
