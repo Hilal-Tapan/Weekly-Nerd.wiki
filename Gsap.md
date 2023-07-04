@@ -26,10 +26,36 @@ Here's an example of a tween using GSAP:
 
 A timeline acts as a container for multiple tweens, enabling developers to choreograph complex animation sequences with precise control. Timelines can be used to synchronize multiple elements, create delays, or stagger animations, resulting in visually appealing and synchronized effects.
 
+Here's an example of a timeline with multiple tweens using GSAP:
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+</head>
+<body>
+  <div id="myElement1">Hello</div>
+  <div id="myElement2">World</div>
+
+  <script>
+    // Create a timeline
+    var tl = gsap.timeline();
+
+    // Add tweens to the timeline
+    tl.to("#myElement1", { duration: 1, x: 200, opacity: 0.5 })
+      .to("#myElement2", { duration: 1, y: 100, opacity: 0.8 }, "-=0.5")
+      .to("#myElement1", { duration: 0.5, rotation: 360 });
+
+    // Play the timeline
+    tl.play();
+  </script>
+</body>
+</html>
+```
+
 GSAP also provides a range of plugins that extend its capabilities. These plugins offer additional features, such as the ability to animate SVG elements, control scroll-based animations, or interact with the physics engine for more realistic motion effects.
 
-Benefits of GSAP
-
+## Benefits of GSAP
 One of the major advantages of using GSAP is its exceptional performance. GSAP leverages hardware acceleration and optimizes animations for smooth playback across various devices and browsers. It employs techniques like CSS-based transitions and transforms, ensuring that animations run efficiently and smoothly, even on mobile devices.
 
 Another key benefit of GSAP is its extensive documentation and active community support. The official GSAP documentation provides comprehensive guides, code examples, and API references, making it easier for developers to get started and explore the library's features. Additionally, an engaged community of GSAP users shares their knowledge and expertise through forums and online platforms, offering valuable insights and assistance to fellow developers.
