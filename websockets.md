@@ -86,4 +86,6 @@ Now you can add things in your client side code:
 Web sockets have transformed web development by enabling real-time communication. Their efficiency, two-way communication, and scalability make them valuable for various applications. By utilizing web sockets, developers can create interactive web experiences that provide real-time updates and seamless collaboration.
 
 ### References
-- 
+- Fette, I., & Melnikov, A. (2011). The WebSocket Protocol. RFC 6455. Retrieved from https://tools.ietf.org/html/rfc6455
+- Mozilla Developer Network (MDN). (n.d.). WebSocket API. Retrieved from https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
+- Geng, X., & Leung, A. (2012). Performance Evaluation of WebSocket and RESTful Services. In Proceedings of the IEEE International Conference on Web Services (ICWS) (pp. 211-218). IEEE.
