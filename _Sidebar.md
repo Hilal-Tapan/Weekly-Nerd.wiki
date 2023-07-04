@@ -11,7 +11,7 @@
 * [Chanel](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/chanel)
 
 ## Artikelen
-* [Artikel 1]()
+* [Gsap](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Gsap)
 * [Artikel 2]()
 * [Artikel 3]()
 
