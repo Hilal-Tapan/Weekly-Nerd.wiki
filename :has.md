@@ -83,5 +83,15 @@ The :has selector in CSS opens up new possibilities for targeting elements based
 Remember to always check for browser compatibility and consider fallback options if necessary. With a solid understanding of the :has selector, you can leverage its power to create more flexible and expressive CSS styles.
 
 ### References
-- 
--
+- Mozilla. (n.d.). :has. MDN Web Docs. Retrieved from https://developer.mozilla.org/en-US/docs/Web/CSS/:has
+
+- CSS-Tricks. (n.d.). The :has Selector. Retrieved from https://css-tricks.com/the-css-has-selector/
+
+- McKenney, D. (2021, May 12). An advanced guide to the CSS :has selector. LogRocket Blog. Retrieved from https://blog.logrocket.com/advanced-guide-css-has-selector/
+
+- Apple Inc. (2021, August 6). CSS :has pseudo-class. WebKit. Retrieved from https://webkit.org/blog/13096/css-has-pseudo-class/
+
+
+
+
+
