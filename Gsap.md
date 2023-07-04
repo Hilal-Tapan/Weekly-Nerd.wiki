@@ -71,3 +71,6 @@ The GreenSock Animation Platform (GSAP) is a versatile and powerful JavaScript l
 
 ### References
 - GreenSock Animation Platform (GSAP). (n.d.). Retrieved July 2, 2023, from https://greensock.com/gsap/
+- GreenSock Animation Platform (GSAP). (n.d.). GitHub. Retrieved July 2, 2023, from https://github.com/greensock/GSAP
+- GreenSock Animation Platform (GSAP). (n.d.). npm. Retrieved July 2, 2023, from https://www.npmjs.com/package/gsap
+- TSH.io. (n.d.). GSAP Library – Making Animations Effortless [Blog post]. Retrieved July 2, 2023, from https://tsh.io/blog/gsap-library-tutorial/
