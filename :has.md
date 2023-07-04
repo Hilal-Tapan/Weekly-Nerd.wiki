@@ -37,6 +37,7 @@ div:has(ul) {
   background-color: lightblue;
 }
 In the above example, any <div> element that contains an <ul> will have a light blue background color applied to it.
+```
 
 ## Compatibility and Browser Support:
 As of the time of writing this article, the :has selector is not widely supported by all browsers. However, some modern browsers like Firefox have started to implement it. It is essential to check the current browser support and consider using alternative approaches or JavaScript-based solutions if broad compatibility is a requirement.
