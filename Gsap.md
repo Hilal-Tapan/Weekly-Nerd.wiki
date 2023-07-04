@@ -53,7 +53,10 @@ Here's an example of a timeline with multiple tweens using GSAP:
 </html>
 ```
 
-GSAP also provides a range of plugins that extend its capabilities. These plugins offer additional features, such as the ability to animate SVG elements, control scroll-based animations, or interact with the physics engine for more realistic motion effects.
+GSAP also provides a range of plugins that extend its capabilities. These plugins offer additional features, such as:
+- the ability to animate SVG elements
+- control scroll-based animations
+- interact with the physics engine for more realistic motion effects
 
 ## Benefits of GSAP
 One of the major advantages of using GSAP is its exceptional performance. GSAP leverages hardware acceleration and optimizes animations for smooth playback across various devices and browsers. It employs techniques like CSS-based transitions and transforms, ensuring that animations run efficiently and smoothly, even on mobile devices.
