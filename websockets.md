@@ -1,10 +1,5 @@
-Real-Time Communication on the Web with Web Sockets!
-
-# Abstract
-Web sockets have revolutionized real-time communication on the web. This article explores how web sockets work, their advantages over traditional web connections, and the possibilities they offer. 
-
-## Introduction
-Web sockets have transformed web development by enabling real-time communication between web browsers and servers. This article explores how web sockets function and the opportunities they create for interactive web applications.
+# Real-Time Communication on the Web with Web Sockets!
+When I started my minor Web development I had no idea what web sockets where. When I was introduced to this my mind was blown of how simple it can be to achieve. Web sockets have transformed web development by enabling real-time communication between web browsers and servers. This article explores how web sockets function and the opportunities they create for interactive web applications.
 
 ## Web Sockets: A Quick Overview
 Web sockets are a special way of communication that allows real-time and continuous data exchange between a web browser and a server. Unlike traditional connections, web sockets establish a long-lasting connection that enables ongoing communication without the need to establish new connections repeatedly.
