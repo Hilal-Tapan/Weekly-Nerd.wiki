@@ -1,4 +1,4 @@
-## Weekly Nerd
+## Gastsprekers
 * [Susan Lau](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Susan-Lau)
 * [Deanna Bosschert](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Deanna-Bosschert)
 * [Cyd Stumpel](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Cyd-Stumpel)
