@@ -6,7 +6,7 @@
 * [Niels Leenheer](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Niels-Leenheer)
 * [Hidde de Vries](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Hidde-de-Vries)
 * [Level30Wizards](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Level30wizards)
-* [NXT Museum]()
+* [NXT Museum](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/nxt-museum)
 * [Brian Buwuah](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Brian-buwuah)
 * [Chanel](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/chanel)
 
