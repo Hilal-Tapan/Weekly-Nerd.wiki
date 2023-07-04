@@ -1,6 +1,8 @@
 # Exploring the Capabilities of GSAP
 ![download](https://github.com/Hilal-Tapan/Weekly-Nerd/assets/94321859/5cdede2c-8615-4a24-a54c-c22023ec3147)
 
+The thing I like most about coding is animations and I always thought css was the way to go until I heard about other technologies like GSAP. It immediately took my attention, so i went investigating.
+
 In today's digital age, web developers are constantly seeking ways to create dynamic and engaging user experiences. One powerful tool in their arsenal is the GreenSock Animation Platform (GSAP). GSAP is a robust JavaScript library that enables developers to create smooth and captivating animations on the web. This article aims to provide an overview of how GSAP works and its key features.
 
 ## How GSAP Works
