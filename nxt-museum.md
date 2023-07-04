@@ -4,6 +4,8 @@ Nxt museum is een museum dat zich richt op mediale kunst. We hebben dit museum b
 ***
 
 ## Overzicht
+
+
 De tentoonsteling van Viatrix kwam je te zien door het hele museum. Het begon in de entree hal waar je een groot scherm zag met de avatar. Vervolgens elke keer in de tussenruimtes zag je grote schermen met de avatar en het verhaal leek steeds door te gaan. Het trok gelijk je aandacht omdat er zoveel werk in detail zat en het een hele bijzondere avatar is. Het is mooi om naar te kijken en lijkt heel echt. 
 
 De kunstenares heeft haar eigen gezichtsuitdrukkingen gemaakt tijdens het maken van deze avatar, ze gebruikt poëzie van Julia Beth-Harris en de avatar beweegt op de etherische soundscape van Imogen Davey.
@@ -29,6 +31,9 @@ Om voice-effecten toe te voegen aan je 3D-avatar, kun je gebruikmaken van audiob
 
 ## Analyse van het ontwerp
 Het ontwerp is gemaakt op grote tv schermen. Je ziet de avatar heel gedetailleerd op een hele vredige rustige manier. Het karakter heeft geen geslacht maar toch vind ik het vrouwelijk ogen. Door het gebruik van roze kleuren en vrouwelijke gezichts features, lange wimpers en soort make-up rondom de ogen. De manier hoe het karakter beweegt en de stem van het karakter vind ik ook heel vrouwelijk en sierlijk. Op de foto hieronder is het karakter te zien.
+
+![Uploading IMG_4927.PNG…]()
+
 
 ***
 
