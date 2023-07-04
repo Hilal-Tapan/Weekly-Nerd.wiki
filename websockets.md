@@ -8,14 +8,14 @@ Web sockets are a special way of communication that allows real-time and continu
 Web sockets use a technology called the WebSocket API, which is a set of tools that help web browsers and servers communicate with each other. To establish a connection, the web browser and the server perform a handshake, where the server verifies the request from the browser. Once the connection is established, both the browser and the server can send and receive data in real time.
 
 ## How to implement it?
-1. Set Up the Project
+### 1. Set Up the Project
 
 - Create a new project directory on your computer.
 - Open a command prompt or terminal and navigate to the project directory.
 - Initialize a new Node.js project by running the command: ```npm init -y```
 - Install the ws library by running the command: ```npm install ws```
 
-2. Create the Server-Side Code
+### 2. Create the Server-Side Code
 
 - Create a new file named server.js in your project directory.
 - Open server.js and import the ws library by adding the following line at the top of the file:
@@ -43,7 +43,7 @@ wss.on('connection', function connection(ws) {
 
 This code example sets up a WebSocket server that listens for connections on port 8080. The connection event handler is triggered whenever a new WebSocket connection is established. Inside this event handler, I handle the message event to receive messages from clients and send a response message back. I also handle the close event to log when a connection is closed.
 
-3. Create the client side code and html
+### 3. Create the client side code and html
 Create a new HTML file named index.html in your project directory.
 Now you can add things in your client side code:
 ```js
@@ -64,11 +64,11 @@ Now you can add things in your client side code:
     };
 ```
 
-4. Start the WebSocket Server
+### 4. Start the WebSocket Server
 - Go back to your command prompt or terminal.
 - Run the command node server.js to start the WebSocket server.
 
-5. Test the Connection
+### 5. Test the Connection
 
 ## Advantages of Web Sockets
 - Real-Time Communication: Web sockets allow instant data transfer, making them ideal for applications like chat programs, collaborative tools, and live financial dashboards that require immediate updates.
