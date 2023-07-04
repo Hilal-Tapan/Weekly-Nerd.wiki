@@ -35,4 +35,4 @@ Sommige dingen herkende ik omdat we een docent hadden die ook bij Triple werkte 
 - prod omgeving
 
 ## Reflectie
-Ik vond de presentatie erg interessant, het was goed te volgen. Als je wil stage lopen bij Triple is dit een goede presentatie. Als je dit niet wil kan het handig zijn voor jezelf. Sommige dingen herkende ik en werkte daar ookal mee, maar sommige dingen ook niet. Zoals vite of svelte, had ik wel van gehoord maar wist niet zo goed wat het inhield.
+Ik vond de presentatie erg interessant, het was goed te volgen. Als je wil stage lopen bij Triple is dit een goede presentatie. Als je dit niet wil kan het handig zijn voor jezelf. Sommige dingen herkende ik en werkte daar ookal mee, maar sommige dingen ook niet. Zoals vite of svelte, had ik wel van gehoord maar wist niet zo goed wat het inhield. Dus het was wel interessant om hier meer over te weten te komen.
