@@ -8,7 +8,7 @@
 * [Hidde de Vries](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Hidde-de-Vries)
 * [Level30Wizards](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Level30wizards)
 * [NXT Museum]()
-* [Brian Buwuah]()
+* [Brian Buwuah](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Brian-buwuah)
 * [Chanel]()
 
 ## Artikelen
