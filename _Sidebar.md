@@ -5,7 +5,7 @@
 * [Cyd Stumpel](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Cyd-Stumpel)
 * [Aaron Gustafson](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Aaron-Gustafson)
 * [Niels Leenheer]()
-* [Hidde de Vries]()
+* [Hidde de Vries](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Hidde-de-Vries)
 * [Level30Wizards]()
 * [NXT Museum]()
 * [Brian Buwuah]()
