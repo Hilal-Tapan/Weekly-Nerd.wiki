@@ -51,3 +51,6 @@ Toegankelijkheids dingen zijn handig voor meerdere mensen. Hoog contrast was eig
 5. Consider how your design choices impact the reading experience
 6. Think about the many different way folks might interact
 7. Map the potential experiences
+
+## Reflectie
+Ik vond deze presentatie erg interessant! Hij legde dingen goed uit en het was goed navolgbaar. Ondanks dat het wat later was doordat het op een laat tijdstip was (tijdsverschil amerika en nl) was het een van de leukere presentaties.
