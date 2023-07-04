@@ -1,4 +1,5 @@
 # Exploring the Capabilities of GSAP
+![download](https://github.com/Hilal-Tapan/Weekly-Nerd/assets/94321859/5cdede2c-8615-4a24-a54c-c22023ec3147)
 
 In today's digital age, web developers are constantly seeking ways to create dynamic and engaging user experiences. One powerful tool in their arsenal is the GreenSock Animation Platform (GSAP). GSAP is a robust JavaScript library that enables developers to create smooth and captivating animations on the web. This article aims to provide an overview of how GSAP works and its key features.
 
@@ -54,9 +55,11 @@ Here's an example of a timeline with multiple tweens using GSAP:
 ```
 
 GSAP also provides a range of plugins that extend its capabilities. These plugins offer additional features, such as:
-- the ability to animate SVG elements
-- control scroll-based animations
-- interact with the physics engine for more realistic motion effects
+- The ability to animate SVG elements
+- Control scroll-based animations
+- Interact with the physics engine for more realistic motion effects
+
+To check all the plugins you can click this [link](https://greensock.com/gsap-plugins/).
 
 ## Benefits of GSAP
 One of the major advantages of using GSAP is its exceptional performance. GSAP leverages hardware acceleration and optimizes animations for smooth playback across various devices and browsers. It employs techniques like CSS-based transitions and transforms, ensuring that animations run efficiently and smoothly, even on mobile devices.
