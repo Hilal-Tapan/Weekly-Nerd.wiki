@@ -2,7 +2,12 @@
 Chanel werkt bij Triple al een jaar, dit is haar eerste baan. Triple doet van alles qua technische diverse dingen.
 
 In een korte tijd hebben ze twee bedrijven overgenomen namelijk oke software en Code D’azur. (Ik heb toevallig stage gelopen bij Code D'azur)
-Grote klanten van hun zijn ajax, nlziet, heineken, citizen.
+Grote klanten van hun zijn:
+* ajax
+* nlziet
+* heineken
+* citizen
+Sommige dingen herkende ik omdat we een docent hadden die ook bij Triple werkte en die vertelde dit ook.
 
 ## Hoe ziet een gemiddelde frontend setup eruit bij triple?
 ### basics:
@@ -30,4 +35,4 @@ Grote klanten van hun zijn ajax, nlziet, heineken, citizen.
 - prod omgeving
 
 ## Reflectie
-Ik vond de presentatie erg interessant, het was goed te volgen. Als je wil stage lopen bij Triple is dit een goede presentatie. Als je dit niet wil kan het handig zijn voor jezelf.
+Ik vond de presentatie erg interessant, het was goed te volgen. Als je wil stage lopen bij Triple is dit een goede presentatie. Als je dit niet wil kan het handig zijn voor jezelf. Sommige dingen herkende ik en werkte daar ookal mee, maar sommige dingen ook niet. Zoals vite of svelte, had ik wel van gehoord maar wist niet zo goed wat het inhield.
