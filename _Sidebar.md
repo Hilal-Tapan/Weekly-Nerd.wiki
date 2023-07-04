@@ -13,7 +13,7 @@
 ## Artikelen
 * [Gsap](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Gsap)
 * [Websockets](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/websockets)
-* [Artikel 3]()
+* [:has](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/:has)
 
 
 
