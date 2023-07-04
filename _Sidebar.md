@@ -9,6 +9,8 @@
 * [Level30Wizards](https://github.com/Hilal-Tapan/Weekly-Nerd/wiki/Level30wizards)
 * [NXT Museum]()
 * [Brian Buwuah]()
+* [Chanel]()
+
 
 
 
